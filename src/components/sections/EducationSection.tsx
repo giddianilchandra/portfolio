@@ -22,7 +22,7 @@ const CAREER_TIMELINE = [
   { year: '2019', label: 'SDET — Lincesoft' },
   { year: '2021', label: 'TAE — Signant' },
   { year: '2023', label: 'SE — M3BI/Zensar' },
-  { year: '2026', label: 'AI-Augmented QA' },
+  { year: '2026', label: 'SE - Delivery — Qentelli' },
 ]
 
 export function EducationSection({ onBack }: { onBack?: () => void }) {

@@ -20,10 +20,10 @@ export const personalInfo: PersonalInfo = {
   linkedin: 'https://www.linkedin.com/in/anilchandra-giddi-a6303b224/',
   website: 'https://giddianilchandra.github.io/portfolio/',
   location: 'Hyderabad, India',
-  currentRole: 'Software Development Engineer in Testing (SDET)',
+  currentRole: 'Senior Software Engineer - Delivery',
   resumeUrl: '/resume.pdf',
   taglines: [
-    'SDET | 6.8 Years Experience',
+    'SDET | 7.3 Years Experience',
     'Selenium-Java & Playwright-Typescript',
     'UI & API Automation Expert',
     'CI/CD Quality Gate Engineer',
@@ -41,7 +41,7 @@ export const bootConfig: BootConfig = {
     '> SYNCING AZURE DEVOPS PIPELINES............... [OK]',
     '> CONNECTING TO REST-ASSURED API SUITE......... [OK]',
     '> MOUNTING HYBRID / BDD / TDD FRAMEWORKS....... [OK]',
-    '> 6.8 YEARS OF AUTOMATION EXPERTISE LOADED',
+    '> 7.3 YEARS OF AUTOMATION EXPERTISE LOADED',
     '> ALL SYSTEMS OPERATIONAL',
   ],
   statusPanels: [
@@ -54,11 +54,11 @@ export const bootConfig: BootConfig = {
 // ─── METRICS ───────────────────────────────────────────────────────────────────
 
 export const metrics: Metric[] = [
-  { label: 'Years Experience', value: 6, suffix: '.8', description: 'in software testing & automation' },
+  { label: 'Years Experience', value: 7, suffix: '.3', description: 'in software testing & automation' },
   { label: 'Test Cases Automated', value: 1200, suffix: '+', description: 'across all projects' },
   { label: 'Automation Coverage', value: 90, suffix: '%', description: 'average achieved' },
   { label: 'Defects Detected', value: 500, suffix: '+', description: 'pre-production defects caught' },
-  { label: 'Workplaces', value: 3, suffix: '', description: 'organizations across testing roles' },
+  { label: 'Workplaces', value: 4, suffix: '', description: 'organizations across testing roles' },
   { label: 'Core Tools', value: 2, suffix: '+', description: 'Selenium-Java & Playwright-TypeScript' },
   { label: 'Projects Delivered', value: 4, suffix: '', description: 'enterprise applications highlighted' },
 ]
@@ -68,9 +68,27 @@ export const metrics: Metric[] = [
 export const experiences: Experience[] = [
   {
     id: 'exp-1',
+    company: 'Qentelli',
+    role: 'Senior Software Engineer - Delivery',
+    period: 'July 2026 — Present',
+    duration: 'Present',
+    highlights: [
+      'Developed and maintained automated test scripts using Playwright and TypeScript',
+      'Automated UI and API testing to ensure high-quality application releases',
+      'Collaborated with developers to identify defects and improve testing efficiency',
+    ],
+    techStack: ['Playwright', 'TypeScript', 'UI Automation', 'API Automation'],
+    metrics: [
+      { label: 'Role', value: 'Senior Engineer' },
+      { label: 'Tool', value: 'Playwright + TS' },
+      { label: 'Focus', value: 'UI & API Testing' },
+    ],
+  },
+  {
+    id: 'exp-2',
     company: 'M3BI — A Zensar Company',
     role: 'Software Engineer',
-    period: 'Jan 2023 — Present',
+    period: 'Jan 2023 — Jun 2026',
     duration: '3.5 years',
     highlights: [
       'Developed and maintained automated test scripts using Playwright and TypeScript',
@@ -86,7 +104,7 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    id: 'exp-2',
+    id: 'exp-3',
     company: 'SIGNANT HEALTH',
     role: 'Test Automation Engineer',
     period: 'Nov 2021 — Dec 2022',
@@ -104,7 +122,7 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    id: 'exp-3',
+    id: 'exp-4',
     company: 'Lincesoft Solutions Pvt Ltd',
     role: 'SDET',
     period: 'Sep 2019 — Oct 2021',

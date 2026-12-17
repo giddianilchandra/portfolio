@@ -54,7 +54,7 @@ export function QuestComplete() {
           transition={{ delay: 0.3 }}
           className="font-sans text-text-muted mb-10 leading-relaxed"
         >
-          All systems operational. 6.8 years of quality engineering expertise, ready to deploy.
+          All systems operational. 7.3 years of quality engineering expertise, ready to deploy.
         </motion.p>
 
         {/* Contact buttons */}

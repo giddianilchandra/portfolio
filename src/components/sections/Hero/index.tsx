@@ -32,7 +32,7 @@ export function Hero() {
           className="flex items-center justify-center gap-3 mb-8"
         >
           <div className="h-px w-12 bg-gradient-to-r from-transparent to-gold opacity-60" />
-          <span className="section-label text-gold">SDET · 6.8 YEARS · HYDERABAD</span>
+          <span className="section-label text-gold">SDET · 7.3 YEARS · HYDERABAD</span>
           <div className="h-px w-12 bg-gradient-to-l from-transparent to-gold opacity-60" />
         </motion.div>
 

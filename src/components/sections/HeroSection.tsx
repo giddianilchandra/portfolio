@@ -175,7 +175,7 @@ export function HeroSection() {
           }}>
             <div>
               <span style={{ display: 'block', color: 'var(--text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.12em' }}>Experience</span>
-              <span style={{ display: 'block', color: 'var(--text)' }}>6.8+ years</span>
+              <span style={{ display: 'block', color: 'var(--text)' }}>7.3+ years</span>
             </div>
             <div>
               <span style={{ display: 'block', color: 'var(--text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.12em' }}>Automation</span>

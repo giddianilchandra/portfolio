@@ -78,7 +78,7 @@ export function AutomationSection() {
         </ScrollReveal>
         <ScrollReveal delay={0.1}>
           <h2 style={{ fontSize: 'clamp(22px, 3vw, 30px)', fontWeight: 700, color: 'var(--text)', margin: '6px 0 0' }}>
-            Automated <span className="gradient-text">3315 Tests</span> Across 6.8 Years
+            Automated <span className="gradient-text">3315 Tests</span> Across 7.3 Years
           </h2>
         </ScrollReveal>
       </div>

@@ -62,10 +62,10 @@ export function AboutSection({ onBack }: { onBack?: () => void }) {
         <ScrollReveal variants={slideInFromLeftVariants}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>
-              I&apos;m a Software Development Engineer in Testing with <strong style={{ color: 'var(--text)' }}>6.8 years</strong> of hands-on experience building robust automation frameworks from the ground up. My expertise spans UI automation with Playwright and Selenium, API testing with Rest-Assured and Postman, and CI/CD pipeline integration on Azure DevOps.
+              I&apos;m a Software Development Engineer in Testing with <strong style={{ color: 'var(--text)' }}>7.3 years</strong> of hands-on experience building robust automation frameworks from the ground up. My expertise spans UI automation with Playwright and Selenium, API testing with Rest-Assured and Postman, and CI/CD pipeline integration on Azure DevOps.
             </p>
             <p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>
-              Currently at <strong style={{ color: 'var(--accent)' }}>M3BI — A Zensar Company</strong>, I architect end-to-end test automation solutions for enterprise-scale tax applications. I believe quality isn&apos;t a phase — it&apos;s embedded into every commit.
+              Currently at <strong style={{ color: 'var(--accent)' }}>Qentelli</strong>, I work as a Senior Software Engineer - Delivery on test automation solutions for enterprise applications. I believe quality isn&apos;t a phase — it&apos;s embedded into every commit.
             </p>
             <p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>
               Beyond traditional testing, I leverage <strong style={{ color: 'var(--text)' }}>AI-augmented tools</strong> including Claude Code, GitHub Copilot, and LLM agents to accelerate test creation and improve defect detection.
