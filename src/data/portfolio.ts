@@ -400,4 +400,22 @@ export const certifications: Certification[] = [
     skills: ['Secondary Education', 'Core Academics'],
     type: 'education',
   },
+  {
+    id: 'ach-1',
+    name: 'Client & Management Appreciation',
+    issuer: 'Professional Achievement',
+    year: 'Career',
+    badgeColor: 'gold',
+    skills: ['Automation Solutions', 'Client Delivery'],
+    type: 'certification',
+  },
+  {
+    id: 'ach-2',
+    name: 'Test Automation Strategy & Best Practices',
+    issuer: 'Professional Achievement',
+    year: 'Career',
+    badgeColor: 'cyan',
+    skills: ['Test Strategy', 'Best Practices', 'Quality Engineering'],
+    type: 'certification',
+  },
 ]

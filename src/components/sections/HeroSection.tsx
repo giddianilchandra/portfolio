@@ -186,8 +186,8 @@ export function HeroSection() {
               <span style={{ display: 'block', color: 'var(--text)' }}>Hyderabad, India</span>
             </div>
             <div>
-              <span style={{ display: 'block', color: 'var(--text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.12em' }}>Tests Written</span>
-              <span style={{ display: 'block', color: 'var(--text)' }}>1200+ automated</span>
+              <span style={{ display: 'block', color: 'var(--text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.12em' }}>Projects Delivered</span>
+              <span style={{ display: 'block', color: 'var(--text)' }}>4 enterprise projects</span>
             </div>
             <div>
               <span style={{ display: 'block', color: 'var(--text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.12em' }}>CI/CD</span>

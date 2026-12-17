@@ -11,11 +11,8 @@ import {
 } from '@/lib/animations'
 
 const ACHIEVEMENTS = [
-  { icon: '🤖', title: 'Automation Pioneer', year: '2019', desc: 'Built first automation framework from scratch' },
-  { icon: '🧠', title: 'AI-Augmented Engineer', year: '2026', desc: 'LLM-assisted test generation' },
-  { icon: '🎯', title: '1200+ Tests Automated', year: '2024', desc: 'Across all projects combined' },
-  { icon: '📊', title: '90%+ Coverage', year: '2023', desc: 'Average automation coverage achieved' },
-  { icon: '🛡️', title: 'Zero Critical Escapes', year: '2024', desc: '500+ defects caught pre-production' },
+  { icon: '🎯', title: 'Client & Management Appreciation', year: 'Career', desc: 'Recognized for automation solutions' },
+  { icon: '🧠', title: 'Automation Strategy & Best Practices', year: 'Career', desc: 'Active contribution to test strategy and quality practices' },
 ]
 
 const CAREER_TIMELINE = [
