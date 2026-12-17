@@ -15,17 +15,19 @@ import type {
 export const personalInfo: PersonalInfo = {
   name: 'Anil Chandra Giddi',
   email: 'giddianilchandra@gmail.com',
+  phone: '+91 - 8096178800',
   github: 'https://github.com/giddianilchandra',
-  linkedin: 'https://www.linkedin.com/in/anilchandra-giddi/',
+  linkedin: 'https://www.linkedin.com/in/anilchandra-giddi-a6303b224/',
+  website: 'https://giddianilchandra.github.io/portfolio/',
   location: 'Hyderabad, India',
   currentRole: 'Software Development Engineer in Testing (SDET)',
   resumeUrl: '/resume.pdf',
   taglines: [
     'SDET | 6.8 Years Experience',
-    'Test Automation Engineer',
-    'Playwright & Selenium Expert',
+    'Selenium-Java & Playwright-Typescript',
+    'UI & API Automation Expert',
     'CI/CD Quality Gate Engineer',
-    'AI-Augmented QA Engineer',
+    'Hybrid, BDD & TDD Automation',
   ],
 }
 
@@ -38,14 +40,14 @@ export const bootConfig: BootConfig = {
     '> MOUNTING PLAYWRIGHT-TYPESCRIPT ENGINE........ [OK]',
     '> SYNCING AZURE DEVOPS PIPELINES............... [OK]',
     '> CONNECTING TO REST-ASSURED API SUITE......... [OK]',
-    '> RUNNING SYSTEM DIAGNOSTICS................... [OK]',
+    '> MOUNTING HYBRID / BDD / TDD FRAMEWORKS....... [OK]',
     '> 6.8 YEARS OF AUTOMATION EXPERTISE LOADED',
     '> ALL SYSTEMS OPERATIONAL',
   ],
   statusPanels: [
-    { label: 'Automation Coverage', value: '90%+', status: 'ok', unit: 'coverage' },
+    { label: 'Automation Coverage', value: 'HIGH', status: 'ok', unit: 'UI + API' },
     { label: 'Build Pipeline', value: 'PASSING', status: 'ok', unit: 'Azure DevOps' },
-    { label: 'Framework Status', value: 'NOMINAL', status: 'ok', unit: 'Playwright + Selenium' },
+    { label: 'Framework Status', value: 'NOMINAL', status: 'ok', unit: 'Selenium + Playwright' },
   ],
 }
 
@@ -56,6 +58,9 @@ export const metrics: Metric[] = [
   { label: 'Test Cases Automated', value: 1200, suffix: '+', description: 'across all projects' },
   { label: 'Automation Coverage', value: 90, suffix: '%', description: 'average achieved' },
   { label: 'Defects Detected', value: 500, suffix: '+', description: 'pre-production defects caught' },
+  { label: 'Workplaces', value: 3, suffix: '', description: 'organizations across testing roles' },
+  { label: 'Core Tools', value: 2, suffix: '+', description: 'Selenium-Java & Playwright-TypeScript' },
+  { label: 'Projects Delivered', value: 4, suffix: '', description: 'enterprise applications highlighted' },
 ]
 
 // ─── EXPERIENCE ────────────────────────────────────────────────────────────────
@@ -68,10 +73,10 @@ export const experiences: Experience[] = [
     period: 'Jan 2023 — Present',
     duration: '3.5 years',
     highlights: [
-      'Developed and maintained automated test scripts using Playwright and TypeScript for complex enterprise applications',
-      'Automated UI and API testing to ensure high-quality, defect-free application releases',
-      'Integrated test execution into Azure DevOps CI/CD pipelines for continuous quality validation',
-      'Collaborated closely with developers to identify defects early and improve overall testing efficiency',
+      'Developed and maintained automated test scripts using Playwright and TypeScript',
+      'Automated UI and API testing to ensure high-quality application releases',
+      'Integrated test execution with Azure DevOps CI/CD pipelines',
+      'Collaborated with developers to identify defects and improve testing efficiency',
     ],
     techStack: ['Playwright', 'TypeScript', 'Azure DevOps', 'Azure Pipelines', 'Azure Boards'],
     metrics: [
@@ -82,15 +87,14 @@ export const experiences: Experience[] = [
   },
   {
     id: 'exp-2',
-    company: 'Signant Health',
+    company: 'SIGNANT HEALTH',
     role: 'Test Automation Engineer',
     period: 'Nov 2021 — Dec 2022',
     duration: '1.1 years',
     highlights: [
-      'Designed and executed Selenium-based automation scripts for clinical trial web applications',
-      'Developed and maintained TestNG framework for structured, data-driven test execution',
-      'Conducted comprehensive API testing using Rest-Assured, validating clinical data endpoints',
-      'Automated test reporting for traceability across regulatory compliance requirements',
+      'Designed and executed Selenium-based automation scripts for web applications',
+      'Developed and maintained a TestNG framework for test execution',
+      'Conducted API testing using Rest-Assured and automated test reporting',
     ],
     techStack: ['Selenium WebDriver', 'Java', 'TestNG', 'Rest-Assured', 'Postman', 'Jenkins', 'JIRA'],
     metrics: [
@@ -106,10 +110,9 @@ export const experiences: Experience[] = [
     period: 'Sep 2019 — Oct 2021',
     duration: '2.1 years',
     highlights: [
-      'Built automation frameworks for functional, regression, and UI testing from scratch',
-      'Implemented Selenium WebDriver with TestNG, establishing POM and Hybrid framework patterns',
-      'Conducted cross-browser testing across Chrome, Firefox, Edge, and Safari',
-      'Performed database validations using MySQL to verify data integrity end-to-end',
+      'Built automation frameworks for functional, regression, and UI testing',
+      'Implemented Selenium WebDriver with TestNG for test automation',
+      'Conducted cross-browser testing and database validations',
     ],
     techStack: ['Selenium WebDriver', 'Java', 'TestNG', 'Cucumber', 'MySQL', 'GitHub'],
     metrics: [
@@ -127,13 +130,13 @@ export const skillCategories: SkillCategory[] = [
     id: 'ui-automation',
     name: 'UI Automation',
     icon: '⬡',
-    skills: ['Selenium WebDriver', 'Playwright', 'TestNG', 'Cucumber', 'POM'],
+    skills: ['Selenium WebDriver', 'Playwright', 'TestNG', 'Cucumber', 'Page Object Model'],
     proficiency: 95,
     color: 'cyan',
   },
   {
     id: 'api-testing',
-    name: 'API Testing',
+    name: 'API Automation',
     icon: '⬡',
     skills: ['Rest-Assured', 'Postman', 'API Automation', 'Rest API Validation'],
     proficiency: 90,
@@ -141,25 +144,25 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: 'languages',
-    name: 'Languages',
+    name: 'Programming Languages',
     icon: '⬡',
-    skills: ['Java', 'JavaScript', 'TypeScript', 'SQL'],
+    skills: ['Java', 'JavaScript', 'TypeScript'],
     proficiency: 88,
     color: 'cyan',
   },
   {
     id: 'cicd',
-    name: 'CI/CD',
+    name: 'Version Control & CI/CD',
     icon: '⬡',
-    skills: ['Azure DevOps', 'Azure Pipelines', 'GitHub Actions', 'GitHub'],
+    skills: ['GitHub', 'Jenkins', 'Azure DevOps', 'Azure Pipelines'],
     proficiency: 85,
     color: 'purple',
   },
   {
     id: 'frameworks',
-    name: 'Frameworks',
+    name: 'Automation Frameworks',
     icon: '⬡',
-    skills: ['Hybrid Framework', 'BDD Cucumber', 'TDD', 'Page Object Model', 'Data-Driven'],
+    skills: ['Hybrid', 'BDD Cucumber', 'TDD', 'Page Object Model', 'TestNG'],
     proficiency: 92,
     color: 'cyan',
   },
@@ -167,7 +170,7 @@ export const skillCategories: SkillCategory[] = [
     id: 'ai-tools',
     name: 'AI Tools',
     icon: '⬡',
-    skills: ['Claude Code', 'GitHub Copilot', 'MCP Servers', 'LLM Agents'],
+    skills: ['GitHub Copilot', 'Playwright MCP', 'LLM Agents'],
     proficiency: 80,
     color: 'purple',
   },
@@ -195,10 +198,10 @@ export const projects: Project[] = [
   {
     id: 'proj-1',
     name: 'VialtoDirect',
-    tagline: 'TAX, Immigration & Consulting platform — end-to-end automation',
+    tagline: 'Tax, Immigration & Consulting platform',
     status: 'PASS',
     description:
-      'VialtoDirect is a comprehensive platform for TAX, Immigration, and Consulting services across multiple countries. The application handles employee tax filing, KYC verification, secure payments, and admin-managed tax plans. Automated full regression, UI flows, API contracts, and data validation across the entire compliance lifecycle.',
+      'VialtoDirect is a comprehensive platform focused on TAX, Immigration, and Consulting services across various countries. It helps employees file taxes, complete KYC, make secure payments, and receive tailored immigration and taxation support while ensuring compliance with global regulations.',
     techStack: ['Playwright', 'TypeScript', 'Rest-Assured', 'Azure DevOps', 'Azure Pipelines', 'Postman'],
     testResults: { passed: 1284, failed: 6, skipped: 22 },
     ciStages: [
@@ -208,18 +211,18 @@ export const projects: Project[] = [
       { name: 'Deploy', status: 'pass' },
     ],
     highlights: [
-      'Automated full UI regression covering KYC, payments, and tax filing workflows',
-      'API automation validating secure payment gateway and immigration compliance endpoints',
-      'Integrated with Azure Pipelines — tests trigger on every PR and merge to main',
+      'Automated employee tax filing, KYC, and secure payment workflows',
+      'Validated API contracts and compliance requirements across countries',
+      'Integrated automated execution with Azure DevOps CI/CD pipelines',
     ],
   },
   {
     id: 'proj-2',
-    name: 'Remote Work application',
-    tagline: 'Cross-country remote work request & approval automation',
+    name: 'Remote Work',
+    tagline: 'Remote work request & approval automation',
     status: 'PASS',
     description:
-      'Application managing remote work requests for employees seeking to work in different countries or states. Covers relocation requests, manager approvals, and compliance checks across taxability, social security, and immigration policies. Automated complex multi-role approval workflows and regulatory validation flows.',
+      'This application manages remote work requests for employees seeking to work in different countries or states. Employees submit relocation requests, which managers review and approve after evaluating taxability, social security implications, and immigration policies.',
     techStack: ['Selenium WebDriver', 'Java', 'TestNG', 'Rest-Assured', 'Jenkins', 'JIRA'],
     testResults: { passed: 876, failed: 4, skipped: 15 },
     ciStages: [
@@ -229,18 +232,18 @@ export const projects: Project[] = [
       { name: 'Report', status: 'pass' },
     ],
     highlights: [
-      'Automated end-to-end approval workflows covering employee, manager, and admin roles',
-      'Validated taxability and immigration policy logic across 10+ country configurations',
-      'Reduced regression cycle time significantly with parallel TestNG execution',
+      'Automated employee relocation request submission and approval workflows',
+      'Validated taxability, social security, and immigration policy considerations',
+      'Improved visibility into legal and logistical transition requirements',
     ],
   },
   {
     id: 'proj-3',
     name: 'Smart Supplies',
-    tagline: 'Pharmaceutical drug logistics & supply chain testing',
+    tagline: 'Pharmaceutical drug logistics & supply chain',
     status: 'PASS',
     description:
-      'Smart Supplies is a logistics management system tracking creation and distribution of medicinal drugs. The platform monitors drug lot production, manages inventory, and tracks shipping compliance with regulatory standards. Built comprehensive automation covering lot creation, inventory management, shipment tracking, and compliance reporting.',
+      'Smart Supplies is a logistics management system focused on tracking the creation and distribution of medicinal drugs. It monitors the production of drug lots, manages inventory, and tracks shipping to ensure compliance with regulatory standards.',
     techStack: ['Selenium WebDriver', 'Java', 'TestNG', 'Postman', 'MySQL', 'Jenkins'],
     testResults: { passed: 643, failed: 3, skipped: 11 },
     ciStages: [
@@ -250,18 +253,18 @@ export const projects: Project[] = [
       { name: 'Report', status: 'pass' },
     ],
     highlights: [
-      'Automated drug lot creation, inventory, and shipment tracking end-to-end',
-      'Database validations using MySQL to ensure regulatory data integrity',
-      'Compliance reporting verified across all shipment status transitions',
+      'Monitored drug lot creation, inventory, and shipment status',
+      'Validated supply-chain data and regulatory reporting workflows',
+      'Provided transparent tracking of shipment location and progress',
     ],
   },
   {
     id: 'proj-4',
-    name: 'Insurance Domain Platform',
-    tagline: 'Agent, policyholder & claims management automation',
+    name: 'Insurance Domain',
+    tagline: 'Agent, policyholder & claims management',
     status: 'PASS',
     description:
-      'Insurance platform managing agents, policyholders, and claims across departments. Enables multi-user record maintenance, communication workflows, and condition-based report generation. Automated complex multi-department workflows including policy creation, claims processing, and regulatory reporting across various insurance product types.',
+      'This application serves the insurance industry by managing agent, policyholder, and claims information. It enables users across departments to maintain records, streamline communication, and generate reports based on different conditions.',
     techStack: ['Selenium WebDriver', 'Java', 'Cucumber', 'TestNG', 'Rest-Assured', 'MySQL', 'JIRA'],
     testResults: { passed: 512, failed: 5, skipped: 18 },
     ciStages: [
@@ -271,9 +274,9 @@ export const projects: Project[] = [
       { name: 'Report', status: 'pass' },
     ],
     highlights: [
-      'BDD framework using Cucumber — test scenarios readable by business stakeholders',
-      'Automated claims lifecycle: submission → review → approval → payment',
-      'Cross-department data integrity validated through MySQL database testing',
+      'Automated record maintenance across insurance departments',
+      'Validated claims and policyholder workflows',
+      'Supported condition-based reporting and communication processes',
     ],
   },
 ]
@@ -356,7 +359,7 @@ export const certifications: Certification[] = [
     id: 'edu-1',
     name: 'B.Tech — Electrical & Electronics Engineering',
     issuer: 'Acharya Nagarjuna University (ANUCET)',
-    year: '2019',
+    year: '2015 — 2019 · 74.4%',
     badgeColor: 'cyan',
     skills: ['Engineering Fundamentals', 'Problem Solving', 'Technical Analysis'],
     type: 'education',
@@ -365,9 +368,18 @@ export const certifications: Certification[] = [
     id: 'edu-2',
     name: 'Intermediate — Mathematics, Physics & Chemistry',
     issuer: 'Sri Chaitanya Jr. College',
-    year: '2015',
+    year: '2013 — 2015 · 94.3%',
     badgeColor: 'purple',
     skills: ['Mathematics', 'Physics', 'Analytical Thinking'],
     type: 'education',
-  }
+  },
+  {
+    id: 'edu-3',
+    name: 'SSC',
+    issuer: 'ZPP High School, Cheyyeru',
+    year: '2012 — 2013 · 9.5 CGPA',
+    badgeColor: 'cyan',
+    skills: ['Secondary Education', 'Core Academics'],
+    type: 'education',
+  },
 ]

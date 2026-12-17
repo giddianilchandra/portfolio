@@ -20,8 +20,10 @@ export interface MenuItem {
 export interface PersonalInfo {
   name: string
   email: string
+  phone?: string
   github: string
   linkedin: string
+  website?: string
   location: string
   currentRole: string
   resumeUrl: string
